@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\TradingService]
+"InputFolder"="C:\\Trading\\Input"
+"ProcessedFolder"="C:\\Trading\\Processed"
+"IntervalSeconds" = dword:0000001e
